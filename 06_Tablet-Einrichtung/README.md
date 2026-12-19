@@ -25,7 +25,7 @@ Jeder Standort bekommt ein eigenes Tablet. Das Verkaufsteam sieht darauf Termine
 
 | Komponente | Details |
 |---|---|
-| Tablets | 3× Samsung Galaxy Tab A11+ (SM-X230), nur WLAN, Schacht nur für microSD (keine SIM) |
+| Tablets | 3× Samsung Galaxy Tab A11+ (SM-X230)|
 | Konten | 1 eigenes Google-Konto pro Standort, kein persönliches Konto |
 | Wiederherstellung | Firmen-Mailadresse als Wiederherstellungskontakt bei allen drei Konten |
 | Internet | Läden: Laden-WLAN · Markt: Hotspot vom Handy |
@@ -37,8 +37,8 @@ Jeder Standort bekommt ein eigenes Tablet. Das Verkaufsteam sieht darauf Termine
 
 1. Tablet einschalten, Sprache Deutsch (Schweiz), mit WLAN verbinden
 2. Mit dem Google-Konto des Standorts anmelden
-3. Samsung-Konto übersprungen (ein Konto weniger zu verwalten)
-4. Standort- und Backup-Abfragen vorerst übersprungen
+3. Samsung-Konto übersprungen
+4. Standort- und Backup-Abfragen bereitgestellt
 
 ### 4.2 Apps aufräumen
 
@@ -47,12 +47,12 @@ Behalten habe ich nur, was im Betrieb gebraucht wird. Der Rest ist deaktiviert o
 | App | Zweck |
 |---|---|
 | Gmail | Kalendereinladungen, Dateien empfangen |
-| Google Kalender | Termine und Hinweise (aus dem Play Store installiert) |
+| Google Kalender | Termine und Hinweise |
 | Google Drive | Dokumente und Checklisten |
 | Chrome | Browser |
 | Fotos, Samsung Kamera | Fotos für Bestellungen und Dokumentation |
 | Play Store | Updates |
-| SumUp Business: POS und Kasse | Kartenzahlung, Anmeldung erst mit den neuen Firmenkonten |
+| SumUp Business: POS und Kasse | Kartenzahlung |
 
 ### 4.3 Kalender freigeben
 
@@ -72,22 +72,18 @@ Der Kalender gehört dem Konto des Inhabers. Geteilt wird nur der Kalender «Lad
 
 ### 4.4 Geräteschutz
 
-«Mein Gerät finden» ist auf allen drei Tablets eingeschaltet (Einstellungen → Google → Alle Dienste). Ein verlorenes Gerät lässt sich so orten, sperren oder löschen.
+«Mein Gerät finden» ist auf allen drei Tablets eingeschaltet. Ein verlorenes Gerät lässt sich so orten, sperren oder löschen.
 
 ### 4.5 Erkennungs-Hintergrund
 
 Für jedes Tablet habe ich einen Hintergrund im Corporate Design erstellt: Logo, Standortname gross, darunter «Nur für den Betrieb · Bei Problemen: Inhaber». Grösse 1920 × 1200 Pixel, Schrift aus dem Logopaket.
 
 
-*Links: Startbildschirm mit grossem Logo. Rechts: Sperrbildschirm, Logo unten, oben Platz für Uhr und Widgets.*
 
-Das erste Bild lag auf dem Sperrbildschirm unter der Uhr und den Widgets. Deshalb gibt es eine zweite Version nur für den Sperrbildschirm. Android nimmt nur ein Bild und dreht es selbst, darum die Querversion.
-
-Verteilt habe ich die Bilder per Mail an das Konto des jeweiligen Tablets: Bild speichern → Einstellungen → Hintergrund.
+Verteilt habe ich die Bilder per Mail an das Konto des jeweiligen Tablets.
 
 
 
-*Tablet mit dem ersten Hintergrund auf dem Sperrbildschirm.*
 
 ## 5. Test und Verifikation
 
@@ -105,11 +101,11 @@ Verteilt habe ich die Bilder per Mail an das Konto des jeweiligen Tablets: Bild 
 | Wiederherstellung über Firmen-Mail | Ein gesperrtes Konto holt die Firma zurück, nicht eine Privatperson |
 ## 7. Ergebnis
 
-Drei Tablets sind als Betriebsgeräte eingerichtet, sofort am Hintergrund erkennbar und mit dem gemeinsamen Kalender verbunden. Noch offen sind das WLAN vor Ort, die SumUp-Anmeldung mit den neuen Firmenkonten und eine App für die Zeiterfassung.
-
+Drei Tablets sind als Betriebsgeräte eingerichtet, sofort am Hintergrund erkennbar und mit dem gemeinsamen Kalender verbunden.
 ## 8. Gelerntes
 
 - Pro Gerät ein eigenes Konto spart später viel Aufwand bei Personalwechseln
 - Kalender immer gezielt teilen, nie den Hauptkalender
 - Ein Hintergrund für den Sperrbildschirm braucht oben freien Platz für Uhr und Widgets
 - Google-Kalender-Besitz lässt sich bei normalen Gmail-Konten nicht übertragen, nur Mitverwalter eintragen
+- Programme gesperrt dass man nicht nutzen darf/kann
