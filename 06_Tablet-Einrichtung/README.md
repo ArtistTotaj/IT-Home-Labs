@@ -78,7 +78,6 @@ Der Kalender gehört dem Konto des Inhabers. Geteilt wird nur der Kalender «Lad
 
 Für jedes Tablet habe ich einen Hintergrund im Corporate Design erstellt: Logo, Standortname gross, darunter «Nur für den Betrieb · Bei Problemen: Inhaber». Grösse 1920 × 1200 Pixel, Schrift aus dem Logopaket.
 
-<img src="images/01_hintergrund_startbildschirm.jpg" width="320" alt="Hintergrund Startbildschirm"> <img src="images/02_hintergrund_sperrbildschirm.jpg" width="320" alt="Hintergrund Sperrbildschirm">
 
 *Links: Startbildschirm mit grossem Logo. Rechts: Sperrbildschirm, Logo unten, oben Platz für Uhr und Widgets.*
 
@@ -86,7 +85,7 @@ Das erste Bild lag auf dem Sperrbildschirm unter der Uhr und den Widgets. Deshal
 
 Verteilt habe ich die Bilder per Mail an das Konto des jeweiligen Tablets: Bild speichern → Einstellungen → Hintergrund.
 
-<img src="images/03_tablet_mit_hintergrund.jpg" width="500" alt="Tablet Uster mit neuem Sperrbildschirm">
+
 
 *Tablet mit dem ersten Hintergrund auf dem Sperrbildschirm.*
 
